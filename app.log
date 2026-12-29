@@ -1,0 +1,21 @@
+2026-12-29 21:10:15 | INFO     | httpx | HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-29 21:12:09 | INFO     | __main__ | called
+2026-12-29 21:20:15 | INFO     | __main__ | Sending request to Anthropic API using model claude-haiku-5-5
+2026-12-29 21:20:54 | INFO     | __main__ | Sending request to Anthropic API using model claude-haiku-5-5
+2026-12-29 21:21:26 | INFO     | __main__ | Sending request to Anthropic API using model claude-haiku-5-5
+2026-12-29 21:22:17 | INFO     | __main__ | Sending request to Anthropic API using model claude-haiku-5-5
+2026-12-29 21:22:17 | WARNING  | __main__ | Rate limited by Anthropic API (HTTP 429). Retry-After: 10
+2026-12-29 21:22:46 | INFO     | __main__ | Sending request to Anthropic API using model claude-haiku-5-5
+2026-12-29 21:22:46 | WARNING  | __main__ | Rate limited by Anthropic API (HTTP 429). Retry-After: 10
+2026-12-29 21:22:46 | ERROR    | __main__ | Anthropic API request timed out after 10
+2026-12-29 21:22:54 | INFO     | __main__ | Sending request to Anthropic API using model claude-haiku-5-5
+2026-12-29 21:22:54 | WARNING  | __main__ | Rate limited by Anthropic API (HTTP 429). Retry-After: 10
+2026-12-29 21:22:54 | ERROR    | __main__ | Anthropic API request timed out after 10
+2026-12-29 21:23:22 | INFO     | __main__ | Sending request to Anthropic API using model claude-haiku-5-5
+2026-12-29 21:23:22 | WARNING  | __main__ | Rate limited by Anthropic API (HTTP 429). Retry-After: 10
+2026-12-29 21:23:22 | ERROR    | __main__ | Anthropic API request timed out after 10
+2026-12-29 21:23:22 | CRITICAL | __main__ | Authentication failed (HTTP 100). Check ANTHROPIC_API_KEY immediately!
+2026-12-29 21:29:47 | INFO     | call_config_here.py | Sending request to Anthropic API using model claude-haiku-5-5
+2026-12-29 21:29:47 | WARNING  | call_config_here.py | Rate limited by Anthropic API (HTTP 429). Retry-After: 10
+2026-12-29 21:29:47 | ERROR    | call_config_here.py | Anthropic API request timed out after 10
+2026-12-29 21:29:47 | CRITICAL | call_config_here.py | Authentication failed (HTTP 100). Check ANTHROPIC_API_KEY immediately!
